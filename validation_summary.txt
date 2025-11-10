@@ -1,0 +1,10 @@
+[SUMMARY]
+Thresholds: |log2FC| > 0.50, FDR < 0.10
+Original DEGs (significant): 43
+Validation DEGs (significant): 3625
+Common universe (genes pre-threshold): 11342
+Overlap (significant in both): 8 (Fisher p = 0.0707)
+Concordant direction: 5/8 (62.5%)
+Correlation of log2FC (Spearman): -0.12
+Correlation of log2FC (Pearson):  0.22
+
