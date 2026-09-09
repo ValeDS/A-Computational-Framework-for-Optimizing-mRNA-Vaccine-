@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, cite the repository and version used,
+  and also cite the associated paper below. See README.md for licensing scope.
+type: software
+title: "A Computational Framework for Optimizing mRNA Vaccine Delivery"
+authors:
+  - family-names: "Di Salvatore"
+    given-names: "Valentina"
+repository-code: "https://github.com/ValeDS/A-Computational-Framework-for-Optimizing-mRNA-Vaccine-"
+url: "https://github.com/ValeDS/A-Computational-Framework-for-Optimizing-mRNA-Vaccine-/releases/tag/v1.0.0"
+version: "1.0.0"
+license: MIT
+# MIT applies to original source code; see README.md for non-code and third-party terms.
+# Repository authorship follows the Git commit metadata; paper authorship is listed below.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Di Salvatore"
+      given-names: "Valentina"
+    - family-names: "Cernuto"
+      given-names: "Federica"
+    - family-names: "Russo"
+      given-names: "Giulia"
+    - family-names: "Pappalardo"
+      given-names: "Francesco"
+  title: "A computational framework for optimizing mRNA vaccine delivery via AI-guided nanoparticle design and in silico gene expression profiling"
+  journal: "Frontiers in Immunology"
+  volume: "16"
+  number: "1628583"
+  year: 2025
+  doi: "10.3389/fimmu.2025.1628583"
+
